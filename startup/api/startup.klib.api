@@ -1,0 +1,31 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.kmp:startup>
+abstract interface com.anatero.kmp.startup/Initializer { // com.anatero.kmp.startup/Initializer|null[0]
+    open val name // com.anatero.kmp.startup/Initializer.name|{}name[0]
+        open fun <get-name>(): kotlin/String // com.anatero.kmp.startup/Initializer.name.<get-name>|<get-name>(){}[0]
+    open val timeout // com.anatero.kmp.startup/Initializer.timeout|{}timeout[0]
+        open fun <get-timeout>(): kotlin.time/Duration? // com.anatero.kmp.startup/Initializer.timeout.<get-timeout>|<get-timeout>(){}[0]
+
+    abstract suspend fun initialize(): kotlin/Result<kotlin/Unit> // com.anatero.kmp.startup/Initializer.initialize|initialize(){}[0]
+    open suspend fun isLoaded(): kotlin/Boolean // com.anatero.kmp.startup/Initializer.isLoaded|isLoaded(){}[0]
+}
+
+final class com.anatero.kmp.startup/StartupCoordinator { // com.anatero.kmp.startup/StartupCoordinator|null[0]
+    constructor <init>(kotlin.collections/List<com.anatero.kmp.startup/Initializer>, com.anatero.kmp.logger/Logger, kotlin.time/Duration = ..., kotlinx.coroutines/CoroutineDispatcher = ...) // com.anatero.kmp.startup/StartupCoordinator.<init>|<init>(kotlin.collections.List<com.anatero.kmp.startup.Initializer>;com.anatero.kmp.logger.Logger;kotlin.time.Duration;kotlinx.coroutines.CoroutineDispatcher){}[0]
+
+    final val isLoading // com.anatero.kmp.startup/StartupCoordinator.isLoading|{}isLoading[0]
+        final fun <get-isLoading>(): kotlinx.coroutines.flow/StateFlow<kotlin/Boolean> // com.anatero.kmp.startup/StartupCoordinator.isLoading.<get-isLoading>|<get-isLoading>(){}[0]
+
+    final suspend fun start() // com.anatero.kmp.startup/StartupCoordinator.start|start(){}[0]
+
+    final object Companion { // com.anatero.kmp.startup/StartupCoordinator.Companion|null[0]
+        final val DefaultTimeout // com.anatero.kmp.startup/StartupCoordinator.Companion.DefaultTimeout|{}DefaultTimeout[0]
+            final fun <get-DefaultTimeout>(): kotlin.time/Duration // com.anatero.kmp.startup/StartupCoordinator.Companion.DefaultTimeout.<get-DefaultTimeout>|<get-DefaultTimeout>(){}[0]
+    }
+}

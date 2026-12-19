@@ -1,0 +1,25 @@
+public abstract interface class com/anatero/kmp/startup/Initializer {
+	public fun getName ()Ljava/lang/String;
+	public fun getTimeout-FghU774 ()Lkotlin/time/Duration;
+	public abstract fun initialize-IoAF18A (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun isLoaded (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/anatero/kmp/startup/Initializer$DefaultImpls {
+	public static fun getName (Lcom/anatero/kmp/startup/Initializer;)Ljava/lang/String;
+	public static fun getTimeout-FghU774 (Lcom/anatero/kmp/startup/Initializer;)Lkotlin/time/Duration;
+	public static fun isLoaded (Lcom/anatero/kmp/startup/Initializer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/anatero/kmp/startup/StartupCoordinator {
+	public static final field Companion Lcom/anatero/kmp/startup/StartupCoordinator$Companion;
+	public synthetic fun <init> (Ljava/util/List;Lcom/anatero/kmp/logger/Logger;JLkotlinx/coroutines/CoroutineDispatcher;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/util/List;Lcom/anatero/kmp/logger/Logger;JLkotlinx/coroutines/CoroutineDispatcher;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun isLoading ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun start (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/anatero/kmp/startup/StartupCoordinator$Companion {
+	public final fun getDefaultTimeout-UwyO8pc ()J
+}
+
