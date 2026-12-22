@@ -2,7 +2,7 @@
 
 An Anatero KMP library. Read the README first. The rules every Anatero library follows:
 
-- One repo, one version, released from a tag `v<version>` (the `release` workflow publishes to Maven Central, signed).
+- One repo, one version, released from a tag `v<version>` (the `release` workflow publishes to https://maven.anatero.com, signed; a person starts Maven Central by hand).
 - Group `com.anatero.kmp` for a library without Compose, `com.anatero.cmp` with it. The package follows the artifact.
 - Every library builds for android, iosArm64, iosSimulatorArm64, jvm and wasmJs, through the `com.anatero.library`
   (or `com.anatero.compose`) and `com.anatero.library-publish` plugins from anatero-gradle-plugins.
